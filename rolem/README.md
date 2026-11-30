@@ -6,12 +6,12 @@ The envelope model provides a dimension-reduction framework for multivariate lin
 
 ## List of files 
 
+- [rolem-v3.pdf](rolem-v3.pdf): preprint 3/2/2026 
+- [supplement-v3.pdf](supplement-v3.pdf): supplementary material 3/1/2026
 - [rolem-v2.pdf](rolem-v2.pdf): preprint 12/9/2025 
 - [supplement-v2.pdf](supplement-v2.pdf): supplementary material 12/10/2025
 - [demo.R](demo.R): example for fitting rolem 
 - [ex-1.R](ex-1.R): example for simulation studies
-- [rolem-v3.pdf](rolem-v3.pdf): preprint 3/2/2026 
-- [supplement-v3.pdf](supplement-v3.pdf): supplementary material 3/1/2026
 
 ## R package 
 
