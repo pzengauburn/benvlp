@@ -6,9 +6,12 @@ We propose a Bayesian framework for scalar-on-tensor regression based on tensor 
 
 ## List of files 
 
+- [bstrem-v1.pdf](bstrem-v1.pdf): preprint with supplementary materials 11/30/2026
 
 ## R package 
 
+- [bstrem_0.1.3.tar.gz](bstrem_0.1.3.tar.gz): R package 
+- [demo-0.1.3.R](demo-0.1.3.R): demo for R package 
 
 ## Reference 
 
