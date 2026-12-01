@@ -15,6 +15,6 @@ We propose a Bayesian framework for scalar-on-tensor regression based on tensor 
 
 ## Reference 
 
-John Skarmeas and Peng Zeng (2026).
+John Skarmeas and Peng Zeng (2026).   
 Bayesian Scalar-on-Tensor Regression via Predictor Envelope Models.
 - arXiv 
