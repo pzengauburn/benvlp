@@ -23,7 +23,7 @@ The envelope model provides a dimension-reduction framework for multivariate lin
 
 ## Reference 
 
-Peng Zeng and Yushan Mu (2025).
+Peng Zeng and Yushan Mu (2025).   
 A Bayesian Approach for Robust Longitudinal Envelope Models.
 - arXiv (https://arxiv.org/abs/2512.09553)
 - published in Statistics in Medicine (https://doi.org/10.1002/sim.70496)
