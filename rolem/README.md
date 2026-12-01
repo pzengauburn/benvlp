@@ -10,8 +10,6 @@ The envelope model provides a dimension-reduction framework for multivariate lin
 - [supplement-v3.pdf](supplement-v3.pdf): supplementary material 3/1/2026
 - [rolem-v2.pdf](rolem-v2.pdf): preprint 12/9/2025 
 - [supplement-v2.pdf](supplement-v2.pdf): supplementary material 12/10/2025
-- [demo.R](demo.R): example for fitting rolem 
-- [ex-1.R](ex-1.R): example for simulation studies
 
 ## R package 
 
@@ -20,6 +18,8 @@ The envelope model provides a dimension-reduction framework for multivariate lin
     * lem(): longitudinal envelope models assuming normally-distributed random errors
     * rlmm(): robust linear mixed-effect models assuming t-distributed random errors
     * summary(): compute BIC, WAIC, posterior means, HPD intervals, etc 
+- [demo.R](demo.R): example for fitting rolem 
+- [ex-1.R](ex-1.R): example for simulation studies
 
 ## Reference 
 
