@@ -4,7 +4,7 @@ This repository contains a collection of code and preprints for Bayesian inferen
 
 - [bstrem](bstrem/): Bayesian scalar-on-tensor regression via predictor envelope models
     * joint work with John Skarmeas
-    * arXiv
+    * arXiv (https://arxiv.org/abs/2612.00360)
 
 - [rolem](rolem/): A Bayesian approach for robust longitudinal envelope models
     * joint work with Yushan Mu 
